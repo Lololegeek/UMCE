@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Add platform-neutral runtime cores with parity tests: `IndexedMinHeap`, `EpochLongIntMap`, `VarIntCodec` and `TickOrderHeap`. None is wired into a server hook and no gameplay behavior changes.
+- Add `tools/java/RuntimeCoresMicrobench.java` and record its results, including the rejected `FreeRunBitmap`, in `benchmark-results/2026-12-05-runtime-cores-microbench.md`.
+
 ## 0.1.0-alpha.2
 
 - Target the server adapter at Minecraft 1.21.1 with Java 21.

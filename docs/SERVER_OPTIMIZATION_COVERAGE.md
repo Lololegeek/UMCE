@@ -8,10 +8,10 @@ This is an implementation inventory, not a list of validated gains. No current g
 | Entity ticking / activation / AI | Brain launch-list experiment and reusable running-task snapshot | Revised snapshot screen regressed; broader parity remains unverified; broader ticking and activation are not implemented |
 | Villagers / POI | Experimental POI collector | No demonstrated screen gain; POI indexing and villagers remain open |
 | Hoppers / inventories / block entities | Independent indexed empty/full scan candidates | Screens and hopper confirmation failed acceptance; full loot/transfer/comparator parity pending; event-driven polling is not implemented |
-| Player tracking / networking | Empty-passenger tracking-distance candidate | Negative screen retained; packet batching, serialization and compression are not implemented |
+| Player tracking / networking | Empty-passenger tracking-distance candidate; `VarIntCodec` runtime core | Negative screen retained; no hook uses the codec; packet batching, serialization and compression are not implemented |
 | Collisions / VoxelShape | Corrected eye-centered suffocation scan; real-block parity tests pass; default OFF and manual-only | No broad compatibility or accepted repeatable gain yet; four-cycle confirmation failed speed/CPU/tail acceptance |
-| Pathfinding | No new patch | Profile search-local allocations and immutable data reuse first |
-| Redstone / scheduled ticks / fluids | No patch | Ordering and gameplay parity require targeted profiles and tests |
+| Pathfinding | No gameplay patch; `IndexedMinHeap` and `EpochLongIntMap` runtime cores exist and pass parity tests ([details](RUNTIME_CORES.md)) | No server hook; profile search-local allocations first, then prove path parity and gains |
+| Redstone / scheduled ticks / fluids | No gameplay patch; `TickOrderHeap` runtime core matches `PriorityQueue` ordering in tests | No server hook; ordering and gameplay parity require targeted profiles and tests |
 | Chunks / loading / unloading / worldgen / lighting | No gameplay patch | Identify bounded snapshot work with precise mutation ownership |
 | Saving / serialization / I/O / storage / RegionFiles / NBT | No gameplay patch | Profile buffer allocations and I/O; preserve crash consistency and snapshot lifetime |
 | Recipes / selectors / commands / portals | No patch | Identify workload-specific costs before choosing algorithms |
